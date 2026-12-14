@@ -31,6 +31,14 @@ label.task{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
 input[type=checkbox]{width:26px;height:26px;flex:none;accent-color:var(--accent)}
 .ok{color:var(--accent);font-weight:700}.no{color:var(--bad);font-weight:700}
 nav{display:flex;justify-content:space-between;gap:8px;margin-top:20px}
+.hero{display:flex;gap:12px;align-items:center}.hero .pet{font-size:3.4rem;line-height:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0;text-align:center}.stats .c{margin:0;padding:8px}.stats b{display:block;font-size:1.3rem}
+.games{display:grid;gap:8px}.games button{text-align:left;font-size:1.1rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opts button{min-height:64px}
+.big{font-size:1.6rem;text-align:center}
+.fx{position:fixed;top:-40px;font-size:1.8rem;pointer-events:none;animation:fall 1.6s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.fx{display:none}}
 </style>
 <main id="app"></main>
 <script>
@@ -70,6 +78,8 @@ day('মনের কথা',['I am happy.|আই অ্যাম হ্যা�
 day('প্রকল্প তৈরি',[],['২৪ পাতার প্রতি ৩ পাতায় ১টি ছবি হলে ছবি কয়টি?|8','১২.৫ + ৭.৫ = ?|20'],['চারার ডায়েরি, পানি ছাঁকনি বা তিন ভাষার ছবি-অভিধান: একটি বানাও']);
 day('আমার প্রদর্শনী',[],['৪৫৬ × ২২ = ?|10032','১৪৪০ মিনিট = কত ঘণ্টা?|24'],['পরিবারকে প্রকল্পটি ৩ মিনিটে বুঝিয়ে বলো','সালাম ও পরিচয় ইংরেজি ও আরবিতে দাও']);
 day('মূল্যায়ন ও আনন্দ',['Thank you, Allah.|থ্যাংক ইউ, আল্লাহ।|শুকরিয়া, আল্লাহ।','جَزَاكَ اللّٰهُ خَيْرًا|জাযাকাল্লাহু খাইরান|আল্লাহ আপনাকে উত্তম প্রতিদান দিন।'],['৪৮৬৫ + ৩২৪৭ = ?|8112','২৪ × ১৬ = ?|384','১৪ টাকা দামের ৬টি জিনিস কিনে ১০০ টাকা দিলে ফেরত কত?|16','১০ মিটার × ৭ মিটার জমির ক্ষেত্রফল কত বর্গমিটার?|70'],['ইংরেজিতে নিজের নাম বলো ও কুশল জিজ্ঞেস করো','আরবিতে সালাম ও উত্তর বলো','লবণ পানিতে ডিম কেন ভাসে, বলো','পরিষ্কার থাকার ৫টি অভ্যাস লেখো','যিনি সাহায্য করেছেন তাঁকে ধন্যবাদ দাও']);
+/* ক্লাস ৩ এর অঙ্ক */
+[[["৩৪৫ + ২৭৮ = ?", "623"], ["৮০০ − ৩৪৬ = ?", "454"], ["৭ × ৮ = ?", "56"]], [["১২৫ + ২৫০ = ?", "375"], ["৬ × ৪ = ?", "24"], ["২৪ ÷ ৪ = ?", "6"]], [["৫টি বই ছিল, আরও ৮টি আনলে। মোট কয়টি?", "13"], ["৯ × ৩ = ?", "27"], ["১৮ ÷ ৩ = ?", "6"]], [["৫০৫ − ১৭৮ = ?", "327"], ["৬ × ৭ = ?", "42"], ["৩৬ ÷ ৬ = ?", "6"]], [["১ ঘণ্টায় কত মিনিট?", "60"], ["৮টার ২ ঘণ্টা পরে কয়টা?", "10"], ["৫ × ৯ = ?", "45"]], [["১২টি পেন্সিলের অর্ধেক কয়টি?", "6"], ["৪ × ৬ = ?", "24"], ["৪০ ÷ ৫ = ?", "8"]], [["৬৭৮ + ১২৩ = ?", "801"], ["৫০০ − ১২৩ = ?", "377"], ["৯ × ৬ = ?", "54"], ["২৮ ÷ ৭ = ?", "4"]], [["৪টি বেঞ্চে ৫ জন করে বসলে মোট কত জন?", "20"], ["৯৮৭ − ৪৫৬ = ?", "531"], ["৩০ ÷ ৫ = ?", "6"]], [["৫ টাকা দামের ৮টি পেন্সিলের দাম কত?", "40"], ["৫০ টাকা থেকে ৪০ টাকা খরচ হলে কত থাকে?", "10"], ["৬ × ৬ = ?", "36"]], [["রাত ৯টা থেকে ভোর ৫টা পর্যন্ত কত ঘণ্টা?", "8"], ["৪৮ ÷ ৮ = ?", "6"], ["২৫০ + ৩৭০ = ?", "620"]], [["১ কেজি চাল ৭০ টাকা। ২ কেজি কত?", "140"], ["১ কেজি = কত গ্রাম?", "1000"], ["৪০০ + ৫০০ = ?", "900"]], [["১ ডজন = কয়টি?", "12"], ["১২টি কলা ৪ জনে ভাগ করলে প্রত্যেকে কয়টি?", "3"], ["৩ × ৭ = ?", "21"]], [["৫ জন ২ গ্লাস করে পানি খেলে মোট কত গ্লাস?", "10"], ["১৪৫ + ১৫৫ = ?", "300"], ["৮ × ৪ = ?", "32"]], [["৭ × ৯ = ?", "63"], ["৯৬ ÷ ৩ = ?", "32"], ["৭০৫ − ২৯৮ = ?", "407"], ["প্রতি বাহু ৫ সেমি হলে বর্গের চারপাশ কত সেমি?", "20"]], [["৫ সারিতে ৬টি করে গাছ। মোট কত?", "30"], ["৩২ ÷ ৪ = ?", "8"], ["২৫০ + ১৩০ = ?", "380"]], [["২০ লিটার পানি থেকে ৭ লিটার খরচ হলে কত থাকে?", "13"], ["৫০ × ৪ = ?", "200"], ["৪৮০ − ২৩০ = ?", "250"]], [["১ সপ্তাহে কত দিন?", "7"], ["৩ সপ্তাহে কত দিন?", "21"], ["৪৫ ÷ ৫ = ?", "9"]], [["৩টি গরু ও ৪টি মুরগির মোট পা কয়টি?", "20"], ["২৩ × ৩ = ?", "69"]], [["২০ ডিগ্রি থেকে ২৫ ডিগ্রি হলে কত বাড়ল?", "5"], ["৮ × ৮ = ?", "64"], ["৮১ ÷ ৯ = ?", "9"]], [["২৫ টাকা ৫ জনে ভাগ করলে প্রত্যেকে কত?", "5"], ["৩৪ × ২ = ?", "68"], ["৬০০ − ৩৫০ = ?", "250"]], [["৬ × ৮ = ?", "48"], ["৭২ ÷ ৮ = ?", "9"], ["২৩৫ + ৪৬৫ = ?", "700"], ["১২ × ৩ = ?", "36"]], [["আলু ৩০ টাকা ও পেঁয়াজ ৬০ টাকা। মোট কত?", "90"], ["১০০ টাকা দিলে কত ফেরত?", "10"]], [["২৪টি বই ৪টি তাকে সমান রাখলে প্রতি তাকে কয়টি?", "6"], ["৯ × ৯ = ?", "81"], ["১০০০ − ১ = ?", "999"]], [["৪ জন ২টি করে পিঠা খেল, আরও ৫টি রইল। মোট কয়টি ছিল?", "13"], ["১৫ × ৩ = ?", "45"]], [["মসজিদ ৩৫০ মিটার দূরে। যাওয়া-আসায় কত মিটার?", "700"], ["দিনে ২ বার যাওয়া-আসা করলে মোট কত মিটার?", "1400"]], [["রোজ ১৫ মিনিট পড়লে ৪ দিনে কত মিনিট?", "60"], ["১০ × ৭ = ?", "70"]], [["রোজ ৫ টাকা জমালে ১০ দিনে কত?", "50"], ["৫ টাকার ৮টি কলমের দাম কত?", "40"]], [["২৪ পাতার প্রতি ৩ পাতায় ১টি ছবি হলে ছবি কয়টি?", "8"], ["১২৫ + ৭৫ = ?", "200"]], [["৪২ × ২ = ?", "84"], ["১২০ মিনিটে কত ঘণ্টা?", "2"]], [["৪৮৬ + ৩২৪ = ?", "810"], ["২৪ × ৩ = ?", "72"], ["১০ টাকার ৬টি জিনিস কিনে ১০০ টাকা দিলে কত ফেরত?", "40"], ["৫৬ ÷ ৭ = ?", "8"]]].forEach((m,i)=>D[i].math=m);
 /* পরীক্ষা: নাম, লাগবে, ধাপ, কেন */
 const X=[0,
 ['কী ডোবে, কী ভাসে','গামলা, পানি, পাতা, পাথর, চামচ, ঢাকনা',['গামলায় পানি নাও','ভাসবে না ডুববে, আগে বলো','একটি একটি করে ছাড়ো'],'সমান আয়তনের পানির চেয়ে ভারী জিনিস ডোবে, হালকা জিনিস ভাসে।'],
@@ -132,5 +142,47 @@ $.addEventListener('click',e=>{
     S[cur+'a'+j]=v;S[cur+'m'+j]=ok;save();r.className=ok?'ok':'no';r.textContent=ok?'সঠিক হয়েছে':nums(v)?'আবার চেষ্টা করো':'আগে সংখ্যা লেখো';status()}
 });
 $.addEventListener('change',e=>{if(e.target.dataset.k){S[e.target.dataset.k]=e.target.checked;save();status()}});
+/* মজার অংশ: কয়েন, ব্যাজ, শব্দ, খেলা */
+let ac;
+function beep(good){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();(good?[523,659,784]:[220,180]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.12;o.frequency.value=f;g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+.15);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.16)})}catch(e){}}
+function party(){for(let i=0;i<18;i++){const e=document.createElement('span');e.className='fx';e.textContent=['⭐','🎈','🌸','🎉'][i%4];e.style.left=Math.random()*92+'vw';e.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),2400)}}
+const coins=()=>Object.keys(S).filter(k=>/^\d+([mt]\d+|x|v)$/.test(k)&&S[k]===true).length*5+(S.g||0);
+const BADGES=[[1,'🌱','প্রথম পা'],[7,'🚲','এক সপ্তাহের বীর'],[14,'🚀','দুই সপ্তাহের তারকা'],[21,'🦁','সাহসী শিক্ষার্থী'],[30,'🏆','ছুটির চ্যাম্পিয়ন']];
+const baseHome=home;
+home=function(){
+  baseHome();const stars=D.filter((_,i)=>done(i)).length,c=coins();
+  const say=['চলো, আজ নতুন কিছু শিখি!','তুমি পারবে, জারিফ!','একটা খেলা খেলবে?','ভুল হলে ভয় নেই, আবার চেষ্টা করো।'][new Date().getSeconds()%4];
+  $.querySelector('h1').insertAdjacentHTML('beforebegin',`<div class="hero"><span class="pet">🦜</span><div class="c">${say}</div></div>`);
+  $.querySelector('h1').nextElementSibling.outerHTML=`<div class="stats"><div class="c">⭐<b>${bn(stars)}</b>তারা</div><div class="c">🪙<b>${bn(c)}</b>কয়েন</div><div class="c">🎖️<b>${bn(Math.floor(c/100)+1)}</b>লেভেল</div></div>`;
+  const grid=$.querySelector('.grid').previousElementSibling;
+  grid.insertAdjacentHTML('beforebegin',`<h2>খেলার মাঠ</h2><div class="games"><button data-g="math">🧮 অঙ্ক ধাঁধা</button><button data-g="word">🔤 অর্থ খুঁজে বের করো</button><button data-g="ear">👂 শুনে বলো</button></div>
+  <h2>আমার ব্যাজ</h2><div class="c">${BADGES.map(([n,i,t])=>`<p>${stars>=n?i:'🔒'} ${t} <span class="m">(${bn(n)}টি তারা)</span></p>`).join('')}</div>`);
+};
+const rnd=n=>Math.floor(Math.random()*n),mix=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const G={};
+function question(){
+  if(G.type==='math'){const op=rnd(3);let a,b,r;
+    if(op===0){a=10+rnd(90);b=10+rnd(90);r=a+b}else if(op===1){a=30+rnd(70);b=1+rnd(29);r=a-b}else{a=2+rnd(9);b=2+rnd(9);r=a*b}
+    const set=new Set([r]);while(set.size<4){const w=r+rnd(19)-9;if(w>=0)set.add(w)}
+    G.q=`${bn(a)} ${'+−×'[op]} ${bn(b)} = ?`;G.ans=bn(r);G.opts=mix([...set].map(bn));G.voice='';}
+  else{const all=D.flatMap(d=>d.say),pick=all[rnd(all.length)],set=new Set([pick[2]]);while(set.size<4)set.add(all[rnd(all.length)][2]);
+    G.q=pick[0];G.ans=pick[2];G.opts=mix([...set]);G.voice=pick[0];}
+}
+function game(msg){
+  if(G.n>=10){$.innerHTML=`<div class="c big">${G.score>=7?'🏆':'💪'}<p>১০টির মধ্যে ${bn(G.score)}টি পেরেছ!</p></div><p><button class="wide" data-g="${G.type}">আবার খেলো</button></p><p><button class="alt wide" data-home>ঘরে ফিরে যাও</button></p>`;if(G.score>=7)party();return}
+  const ear=G.type==='ear';
+  $.innerHTML=`<button class="alt" data-home>← ঘরে ফিরে যাও</button><p>প্রশ্ন ${bn(G.n+1)}/১০ · পেরেছ ${bn(G.score)}টি</p><p class="ok">${msg||''}</p>
+  <div class="c big">${ear?'🔊 শুনে অর্থ বেছে নাও':`<span dir="auto">${G.q}</span>`}</div>${G.voice?`<p><button class="alt wide" data-say="${esc(G.voice)}">শোনো</button></p><p id="voice" class="no"></p>`:''}
+  <div class="opts">${G.opts.map(o=>`<button data-o="${esc(o)}">${o}</button>`).join('')}</div>`;
+  if(ear)speak(G.voice);
+}
+$.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const s=b.dataset;
+  if(s.g){Object.assign(G,{type:s.g,n:0,score:0});question();game();scrollTo(0,0)}
+  else if(s.o!==undefined){const ok=s.o===G.ans;beep(ok);const msg=ok?'🎉 সাবাশ! সঠিক।':'সঠিক উত্তর ছিল: '+G.ans;if(ok){G.score++;S.g=(S.g||0)+1;save()}G.n++;if(G.n<10)question();game(msg)}
+  else if(s.m){const ok=S[cur+'m'+s.m];beep(ok);if(ok)party()}
+});
+$.addEventListener('change',e=>{if(e.target.checked){beep(true);if(done(cur))party()}});
+
 home();
 </script>
